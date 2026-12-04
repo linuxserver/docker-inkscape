@@ -11,7 +11,6 @@ LABEL maintainer="thelamer"
 
 # title
 ENV TITLE=Inkscape \
-    NO_GAMEPAD=true \
     PIXELFLUX_WAYLAND=true
 
 RUN \
